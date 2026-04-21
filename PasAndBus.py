@@ -1,3 +1,4 @@
+#Погнали
 import random
 
 class Passenger:
